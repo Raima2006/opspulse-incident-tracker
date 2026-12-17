@@ -177,3 +177,19 @@ To keep credentials safe and the repository lightweight:
 - **Connection refused / timeout in MongoDB Atlas:** Confirm your current IP address is allowed in MongoDB Atlas **Network Access** and your cluster is active.
 - **Port already in use:** Change `PORT` in `server/.env` (for example, to `5001`) or stop the conflicting process before restarting the server.
 - **Frontend cannot reach backend:** Ensure both the Express server and Vite client are running and check the API base URL configured in `client/`.
+  
+### Incident Dashboard
+*Main dashboard displaying summary KPI cards, search and status/severity filters, and tracked incidents with linked runbooks.*
+<img width="800" height="550" alt="dashboard" src="https://github.com/user-attachments/assets/3e942134-aa3f-4987-8dbe-229988200113" />
+
+### Incident Detail & Runbook Workflow
+*Incident detail view with status workflow controls (`Open`, `Investigating`, `Resolved`), root cause prompt, and attached Kubernetes recovery runbook steps.*
+<img width="562" height="562" alt="Screenshot 2026-12-17 232910" src="https://github.com/user-attachments/assets/c76aa9fe-6b28-4887-8728-f26ea25e6e93" />
+
+### Activity Timeline & Incident Management
+*Continuation of the runbook checklist, timestamped activity timeline, and incident deletion control.*
+<img width="400" height="400" alt="incident-detail-bottom" src="https://github.com/user-attachments/assets/72431bba-c6d3-4360-9251-c9568668d489" />
+
+### Log New Incident Modal
+*Modal form for logging a new incident with title, service name, severity level, optional runbook attachment, and description.*
+<img width="400" height="400" alt="Screenshot 2026-12-17 233010" src="https://github.com/user-attachments/assets/f48aaacf-e36e-470f-b5ea-d807bddc6c2a" />
